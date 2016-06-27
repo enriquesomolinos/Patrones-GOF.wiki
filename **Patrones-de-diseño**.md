@@ -1,4 +1,4 @@
-**Patrones de diseño**
+
 
 Este proyecto contiene una implementación básica de los patrones de diseño más conocidos:
 
